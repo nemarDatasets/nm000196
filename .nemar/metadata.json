@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "c-VEP dataset from Thielen et al. (2015)",
-  "description": "A 64-channel EEG dataset of 12 healthy participants using a broad-band visually evoked potential (BBVEP) c-VEP brain-computer interface. Participants operated an online 6x6 matrix speller in which cells were flashed with modulated Gold codes. The dataset supports work on reconvolution-based template prediction and code-modulated VEP BCI classification. This version is a preprocessed derivative distributed through MOABB.",
-  "methods_description": "EEG was recorded at 2048 Hz with a Biosemi ActiveTwo 64-channel system. Each participant completed 3 copy-spelling runs of 36 trials, each lasting 4.2 s (4 cycles of 126-bit modulated Gold codes). Data were downsampled to 360 Hz, linearly de-trended, common-average referenced and spectrally filtered. Classification used template matching with canonical correlation analysis.",
+  "description": "A 64-channel EEG dataset from 12 healthy participants using a broad-band visually evoked potential (BBVEP) code-modulated VEP brain-computer interface. Participants used a 6x6 matrix speller in which cells were flashed with modulated Gold codes. Responses were modeled by a reconvolution approach to generate templates for classification. The dataset is a BIDS-formatted derivative of the original Radboud data collection.",
+  "methods_description": "EEG was recorded with a Biosemi ActiveTwo system (64 channels, 2048 Hz) while 12 participants performed 3 copy-spelling runs of 36 trials each (4.2 s per trial) on a 6x6 speller using modulated Gold codes (126 bits). Data were downsampled to 360 Hz, detrended, common-average referenced, and spectrally filtered. Classification used template matching with canonical correlation analysis.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,12 +26,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
+      "term": "c-VEP"
+    },
+    {
       "term": "Evoked Potentials, Visual",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
-    },
-    {
-      "term": "c-VEP"
     },
     {
       "term": "Gold codes"
@@ -90,18 +90,20 @@
     "eeg"
   ],
   "sizes": [
-    "11.02 GB (73 files)"
+    "15.64 GB (181 files)"
   ],
   "formats": [
-    ".bdf",
+    ".eeg",
     ".gdf",
     ".json",
     ".loc",
     ".mat",
     ".md",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "fb26765b2468029595221a18e59bef50d5bb6d54ed22017223eb53b12e5a20b6"
+  "source_hash": "612f4acdaf2a10b86807a1ca6dfc667d899bf374b7d596089f43eb44ba616082"
 }
