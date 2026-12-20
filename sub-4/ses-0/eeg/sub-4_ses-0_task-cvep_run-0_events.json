@@ -25,11 +25,9 @@
 	},
 	"Description": "Event annotations for cvep task (0.0, 1.0).",
 	"StimulusPresentation": {
-		"StimulusType": "pseudo-random noise-code",
-		"StimulusModalities": [
-			"visual"
-		],
-		"PrimaryModality": "visual",
-		"Environment": "laboratory"
+		"display": "24 inch BenQ XL2420T LED monitor",
+		"refresh_rate": "120 Hz",
+		"resolution": "1920 x 1080 pixels",
+		"viewing_distance": "75 cm"
 	}
 }

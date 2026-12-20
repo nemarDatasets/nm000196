@@ -1,3 +1,8 @@
+1.1.0 2026-12-20
+  - Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (.vhdr/.vmrk/.eeg) format using MOABB develop (commit 11005f45): Rebuilt all 36 runs across 12 subjects from source GDF recordings in lossless float32 BrainVision format with exact trial onset annotations and sample counts.
+  - Archived prior v1.0.5 `*_scans.tsv` tables unchanged under `sourcedata/scans-1.0.5/`.
+  - Preserved `sourcedata/`, `Name`, `DatasetDOI`, `License`, `Authors`, `ReferencesAndLinks`, and existing `participants.tsv` entries.
+
 1.0.5 2026-10-17
   - sourcedata_provenance.json: corrected the subject label of 1 entry (the shared electrode file `resources/biosemi64.loc` was filed under subject 12).
     resources/biosemi64.loc: 12 -> null
