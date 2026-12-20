@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "c-VEP dataset from Thielen et al. (2015)",
-  "description": "A 64-channel EEG dataset from 12 healthy participants using a broad-band visually evoked potential (BBVEP) brain-computer interface. The interface was a 6x6 matrix speller driven by modulated Gold codes. Participants completed three copy-spelling runs of 36 trials each. The original study used a reconvolution model to predict responses to unseen stimulation sequences and used them as templates for classification. It reached about 86% online accuracy.",
-  "methods_description": "EEG was recorded with a Biosemi ActiveTwo system (64 active electrodes, 2048 Hz) while participants attended target cells in a 6x6 speller flashing with modulated Gold codes (126 bits, 1.05 s per cycle). Each trial lasted 4.2 s (4 code cycles). Data were downsampled to 360 Hz, linearly de-trended, common-average referenced and spectrally filtered. Classification used template matching with correlation and canonical correlation analysis for spatial filtering.",
+  "description": "A 64-channel EEG dataset of 12 healthy participants using a broad-band visually evoked potential (BBVEP) c-VEP brain-computer interface. Participants operated an online 6x6 matrix speller in which cells were flashed with modulated Gold codes. The dataset supports work on reconvolution-based template prediction and code-modulated VEP BCI classification. This version is a preprocessed derivative distributed through MOABB.",
+  "methods_description": "EEG was recorded at 2048 Hz with a Biosemi ActiveTwo 64-channel system. Each participant completed 3 copy-spelling runs of 36 trials, each lasting 4.2 s (4 cycles of 126-bit modulated Gold codes). Data were downsampled to 360 Hz, linearly de-trended, common-average referenced and spectrally filtered. Classification used template matching with canonical correlation analysis.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -18,9 +18,7 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
     },
     {
       "term": "Brain-Computer Interfaces",
@@ -105,5 +103,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "cd33944b6a600b138de10bde856aa419a7da3a2abcc6338f548d28f81adb2ae8"
+  "source_hash": "fb26765b2468029595221a18e59bef50d5bb6d54ed22017223eb53b12e5a20b6"
 }
